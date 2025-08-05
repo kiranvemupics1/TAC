@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero text-center">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 fade-in">
+                <h1 class="display-4 fw-bold mb-4">Welcome to TAC</h1>
+                <p class="lead mb-5">Transforming ideas into innovative solutions with cutting-edge technology</p>
+                <a href="/about" class="btn btn-light btn-lg me-3">Learn More</a>
+                <a href="/members" class="btn btn-outline-light btn-lg">Meet Our Team</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 fade-in">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-rocket text-primary fa-3x mb-4"></i>
+                        <h3 class="card-title h4 mb-3">Innovation</h3>
+                        <p class="card-text text-muted">Pushing boundaries with cutting-edge solutions and creative thinking.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 fade-in">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-code text-primary fa-3x mb-4"></i>
+                        <h3 class="card-title h4 mb-3">Technology</h3>
+                        <p class="card-text text-muted">Leveraging the latest technologies to build robust solutions.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 fade-in">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-users text-primary fa-3x mb-4"></i>
+                        <h3 class="card-title h4 mb-3">Collaboration</h3>
+                        <p class="card-text text-muted">Working together to achieve exceptional results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+    <h1>Welcome to the Home Page</h1>
+    <p>This is the content specific to the Home section of the website.</p>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
